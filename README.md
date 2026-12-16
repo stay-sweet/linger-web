@@ -4,7 +4,7 @@ The English/Swedish website for Linger, an app for a couple's intimate life on i
 
 **Status: local draft.** The site is not published and has no GitHub repository yet. Before publishing (LIN-50 in linger-apple's `.floe/work.md`):
 
-- Fill in the provider in both privacy policies (`[company name]`, `[address]`) and set the date. Remove the draft notice (`<div class="draft">`) from both.
+- Fill in Stay Sweet AB's registration number in both privacy policies (`[org. no.]`, `[org.nr]`) and set the date. Remove the draft notice (`<div class="draft">`) from both.
 - Have counsel check the legal bases (section 10) and the open questions recorded in LIN-50.
 - Drop section 5 (Purchases) and the Couple mode support section if couple mode does not ship with the first release.
 - Decide the site's own copy and visual direction once the new illustrations exist. The current pictures are for private use and are not on the site.
