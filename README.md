@@ -2,7 +2,7 @@
 
 The English/Swedish website for Linger, an app for a couple's intimate life on iPhone. It follows Homefin's website (the portfolio product sites standard) in structure, in Linger's dark plum and gold. Plain HTML, shared CSS and a small language selector; no build step, external dependencies or analytics.
 
-**Status: local draft.** The site is not published and has no GitHub repository yet. Before publishing (LIN-50 in linger-apple's `.floe/work.md`):
+**Status: draft.** The repository is `stay-sweet/linger-web` (public, created 17 December 2026), but GitHub Pages is off and the domain isn't set up, so nothing is served. Before publishing (LIN-50 in linger-apple's `.floe/work.md`):
 
 - Fill in Stay Sweet AB's registration number in both privacy policies (`[org. no.]`, `[org.nr]`) and set the date. Remove the draft notice (`<div class="draft">`) from both.
 - Have counsel check the legal bases (section 10) and the open questions recorded in LIN-50.
@@ -42,7 +42,7 @@ Open `http://127.0.0.1:8000/`. Check the six localized pages at desktop and mobi
 
 ## GitHub Pages
 
-Intended for `stay-sweet/linger-web` at `https://linger.staysweet.dev`, published like Homefin's site: the `main` branch's root through **Settings → Pages → Deploy from a branch**, `CNAME` with the custom domain, `.nojekyll`, and a `linger` DNS CNAME to `stay-sweet.github.io` with HTTPS. Creating the repository and publishing are the owner's decisions. Paths are root-relative for the custom domain.
+To publish at `https://linger.staysweet.dev`, set it up like Homefin's site: the `main` branch's root through **Settings → Pages → Deploy from a branch**, `CNAME` with the custom domain, `.nojekyll`, and a `linger` DNS CNAME to `stay-sweet.github.io` with HTTPS. Publishing is the owner's decision. Set the repository's website to the domain once the site is live. Paths are root-relative for the custom domain.
 
 The App Store listing (`Store/listing.md` in linger-apple) uses `https://linger.staysweet.dev/` (marketing), `/support/` and `/privacy/`, which pick the visitor's language.
 
